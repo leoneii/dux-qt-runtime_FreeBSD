@@ -43,7 +43,9 @@
 #include <sys/mman.h>
 #include <sys/poll.h>
 #include <sys/stat.h>
+#ifdef __linux__ // the BSDs declare major() and minor() in sys/types.h
 #include <sys/sysmacros.h>
+#endif
 #include <sys/types.h>
 #include <unistd.h>
 #include <vulkan/vulkan_core.h>
