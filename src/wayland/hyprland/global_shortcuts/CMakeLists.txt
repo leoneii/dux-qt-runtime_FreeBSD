@@ -13,7 +13,7 @@ qt_add_qml_module(quickshell-hyprland-global-shortcuts
 wl_proto(wlp-hyprland-shortcuts hyprland-global-shortcuts-v1 "${CMAKE_CURRENT_SOURCE_DIR}")
 
 target_link_libraries(quickshell-hyprland-global-shortcuts PRIVATE
-	Qt::Qml Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::Qml Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	Qt::Quick # pch
 	wlp-hyprland-shortcuts
 )

@@ -10,7 +10,7 @@ target_link_libraries(quickshell-wayland-windowsystem-init PRIVATE Qt::Quick)
 wl_proto(wlp-ext-workspace ext-workspace-v1 "${WAYLAND_PROTOCOLS}/staging/ext-workspace")
 
 target_link_libraries(quickshell-wayland-windowsystem PRIVATE
-	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	wlp-ext-workspace
 )
 

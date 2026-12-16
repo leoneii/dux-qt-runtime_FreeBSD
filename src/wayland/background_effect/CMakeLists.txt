@@ -15,7 +15,7 @@ qs_add_module_deps_light(quickshell-wayland-background-effect quickshell-core)
 wl_proto(wlp-background-effect ext-background-effect-v1 "${WAYLAND_PROTOCOLS}/staging/ext-background-effect")
 
 target_link_libraries(quickshell-wayland-background-effect PRIVATE
-	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	wlp-background-effect
 )
 

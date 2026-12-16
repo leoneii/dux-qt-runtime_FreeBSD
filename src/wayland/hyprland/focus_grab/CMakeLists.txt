@@ -15,7 +15,7 @@ qs_add_module_deps_light(quickshell-hyprland-focus-grab quickshell-core)
 wl_proto(wlp-hyprland-focus-grab hyprland-focus-grab-v1 "${CMAKE_CURRENT_SOURCE_DIR}")
 
 target_link_libraries(quickshell-hyprland-focus-grab PRIVATE
-	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	wlp-hyprland-focus-grab
 )
 

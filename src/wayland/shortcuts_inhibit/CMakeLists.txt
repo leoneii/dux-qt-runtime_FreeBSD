@@ -14,7 +14,7 @@ qs_add_module_deps_light(quickshell-wayland-shortcuts-inhibit quickshell-core)
 wl_proto(wlp-shortcuts-inhibit keyboard-shortcuts-inhibit-unstable-v1 "${WAYLAND_PROTOCOLS}/unstable/keyboard-shortcuts-inhibit")
 
 target_link_libraries(quickshell-wayland-shortcuts-inhibit PRIVATE
-	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	wlp-shortcuts-inhibit
 )
 

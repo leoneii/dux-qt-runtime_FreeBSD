@@ -26,7 +26,7 @@ if (WAYLAND_TOPLEVEL_MANAGEMENT)
 	wl_proto(wlp-hyprland-toplevel-mapping hyprland-toplevel-mapping-v1 "${CMAKE_CURRENT_SOURCE_DIR}")
 
 	target_link_libraries(quickshell-hyprland-ipc PRIVATE
-		Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+		Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 		wlp-hyprland-toplevel-mapping
 		wlp-foreign-toplevel
 	)

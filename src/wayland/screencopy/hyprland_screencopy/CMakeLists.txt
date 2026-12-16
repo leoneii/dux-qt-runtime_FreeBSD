@@ -5,7 +5,7 @@ qt_add_library(quickshell-wayland-screencopy-hyprland STATIC
 wl_proto(wlp-hyprland-screencopy hyprland-toplevel-export-v1 "${CMAKE_CURRENT_SOURCE_DIR}")
 
 target_link_libraries(quickshell-wayland-screencopy-hyprland PRIVATE
-	Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	Qt::Quick # for pch
 )
 

@@ -23,7 +23,7 @@ if (NOT TARGET wlp-ext-foreign-toplevel)
 endif()
 
 target_link_libraries(quickshell-wayland-toplevel-management PRIVATE
-	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	wlp-foreign-toplevel wlp-ext-foreign-toplevel
 )
 

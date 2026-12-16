@@ -35,7 +35,7 @@ configure_file(build.hpp.in build.hpp @ONLY)
 target_include_directories(quickshell-wayland-screencopy PRIVATE ${CMAKE_CURRENT_BINARY_DIR})
 
 target_link_libraries(quickshell-wayland-screencopy PRIVATE
-	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::Quick Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	quickshell-wayland-buffer
 	${SCREENCOPY_MODULES}
 )

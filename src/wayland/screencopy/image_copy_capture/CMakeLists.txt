@@ -10,7 +10,7 @@ wl_proto(wlp-image-copy-capture ext-image-copy-capture-v1 "${WAYLAND_PROTOCOLS}/
 wl_proto(wlp-image-capture-source ext-image-capture-source-v1 "${WAYLAND_PROTOCOLS}/staging/ext-image-capture-source")
 
 target_link_libraries(quickshell-wayland-screencopy-icc PRIVATE
-	Qt::WaylandClient Qt::WaylandClientPrivate wayland-client
+	Qt::WaylandClient Qt::WaylandClientPrivate PkgConfig::wayland
 	Qt::Quick # for pch
 )
 
